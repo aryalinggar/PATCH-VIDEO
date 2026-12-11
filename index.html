@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090E1A" />
+    <title>PATCH VIDEO — Studio Kompresor, Enhancer &amp; TikTok Checker</title>
+    <meta
+      name="description"
+      content="PATCH VIDEO Studio dengan FFmpeg Kompresor, Video Enhancer 5 Preset, TikTok Checker & Deteksi FPS FFprobe, Preview Sebelum-Sesudah, serta tema Dark, Light & System."
+    />
+    <meta property="og:title" content="PATCH VIDEO — Studio Kompresor, Enhancer & TikTok Checker" />
+    <meta
+      property="og:description"
+      content="Kompres video MP4 480p–4K, tingkatkan kualitas dengan 5 preset FFmpeg, periksa analitik & FPS TikTok, dan kelola riwayat lokal."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('patch_video_theme');
+          var pref = saved === 'light' || saved === 'dark' || saved === 'system' ? saved : 'system';
+          var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = pref === 'dark' || (pref === 'system' && sysDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#090E1A' : '#F4F7FB');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F4F7FB] text-[#0F172A] dark:bg-[#090E1A] dark:text-[#F8FAFC] antialiased selection:bg-[#2563EB] selection:text-white transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

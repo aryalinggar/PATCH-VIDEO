@@ -1,0 +1,6 @@
+{
+  "name": "PATCH VIDEO",
+  "description": "Aplikasi kompresor video dan Video Enhancer berbasis FFmpeg dengan desain Neo Brutalism kuning, hitam, dan putih, preview sebelum-sesudah, serta riwayat pemrosesan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
