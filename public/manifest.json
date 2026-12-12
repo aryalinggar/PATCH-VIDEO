@@ -1,0 +1,10 @@
+{
+  "name": "PATCH VIDEO",
+  "short_name": "PATCH VIDEO",
+  "description": "Studio Kompresor Video, Video Enhancer FFmpeg, dan TikTok Checker.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090E1A",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary"
+}
